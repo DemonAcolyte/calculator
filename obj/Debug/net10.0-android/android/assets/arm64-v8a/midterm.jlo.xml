@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc641b1983eefe219756" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="midterm.MainActivity, midterm">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc641b1983eefe219756" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="midterm.MainApplication, midterm" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="midterm" module-name="midterm.dll">
+    <type assembly-qualified-name="midterm.MainActivity, midterm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="midterm.MainActivity" java-key="crc641b1983eefe219756.MainActivity" managed-key="midterm.MainActivity" partial-assembly-qualified-name="midterm.MainActivity, midterm" />
+    <type assembly-qualified-name="midterm.MainApplication, midterm, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="midterm.MainApplication" java-key="crc641b1983eefe219756.MainApplication" managed-key="midterm.MainApplication" partial-assembly-qualified-name="midterm.MainApplication, midterm" />
+  </acw-types>
+</api>
